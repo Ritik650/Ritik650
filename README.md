@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Ritik%20Yadav&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20pipelines%2C%20analysis%20%26%20ML%20%7C%20IIT%20Madras&descAlignY=58&descSize=16" width="100%"/>
+<img src="./assets/header.svg" width="100%"/>
 
 <a href="https://ritik650.github.io">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=8B5CF6&center=true&vCenter=true&width=650&lines=Data+Analyst+%2B+Engineer+%7C+ML+%40+IIT+Madras;80.9M+court+cases+in+DuckDB+%2B+dbt;1.07B+weather+rows+in+ClickHouse;4x+National+Hackathon+Winner+%F0%9F%8F%86;Open+to+Data+%2F+ML+internships" alt="Typing SVG" />
@@ -134,7 +134,7 @@ Opened [PR #450](https://github.com/Imbad0202/academic-research-skills/pull/450)
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<img src="./assets/footer.svg" width="100%"/>
 
 <sub>⭐ Thanks for stopping by — try a query in the <a href="https://ritik650.github.io">SQL playground</a>.</sub>
 
