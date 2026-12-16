@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4F46E5"/>
+      <stop offset="0.5" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+    <style>.w{animation:drift 10s ease-in-out infinite alternate}@keyframes drift{from{transform:translateX(0)}to{transform:translateX(-150px)}}</style>
+  </defs>
+  <g class="w"><path d="M0 38 C160 70 320 15 480 40 S800 75 960 42 S1250 15 1400 40 V60 H0 Z" fill="url(#g)" opacity="0.45"/></g>
+  <path d="M0 45 C150 15 300 70 450 50 S750 10 900 40 S1120 60 1200 35 V100 H0 Z" fill="url(#g)"/>
+</svg>
